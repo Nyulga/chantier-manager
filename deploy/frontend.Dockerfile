@@ -5,7 +5,7 @@
 
 # --- Étape 1 : construction du site (Node 24 et pnpm) --------------------------------------
 # node:24-alpine
-FROM node@sha256:e18c3ccdf7d71619990b0e85639f506e2028a95410999cab24cc373cbd10e0ac AS construction
+FROM node@sha256:dbb2466ce9312874d6fb2e7424c0b85a11ba3da17d1c322d0760c78c47d031ff AS construction
 
 # La version de pnpm est celle de `packageManager` dans frontend/package.json.
 RUN npm install --global pnpm@12.21.0
